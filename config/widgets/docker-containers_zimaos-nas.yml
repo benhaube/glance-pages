@@ -55,7 +55,7 @@
     f1-replay-timing-f1timing-1:
       name: F1 Replay Timing
       description: F1 Timing Data
-      icon: auto-invert /assets/icons/f1-replay-timing.svg
+      icon: si:f1
       url: http://storage-server.internal:8000
     gitea:
       name: Gitea
