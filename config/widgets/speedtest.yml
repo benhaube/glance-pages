@@ -1,4 +1,6 @@
 - type: speedtest
+  title: Speedtest
+  title-icon: auto-invert /app/assets/lucide/gauge.svg
   concurrent: 3
   duration: 15s
   update-interval: 6h
