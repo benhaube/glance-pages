@@ -1,0 +1,4 @@
+- type: speedtest
+  concurrent: 3
+  duration: 15s
+  update-interval: 6h
