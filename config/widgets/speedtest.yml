@@ -1,7 +1,6 @@
 - type: speedtest
   title: Speedtest
   title-icon: auto-invert /assets/lucide/gauge.svg
-  server: https://librespeed.org/
   concurrent: 3
   duration: 15s
   update-interval: 6h
