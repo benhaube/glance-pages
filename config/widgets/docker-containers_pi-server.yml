@@ -45,7 +45,7 @@
     homeassistant:
       name: Home Assistant
       description: Smarthome control panel
-      url: http://pi-server.internal:8123
+      url: https://home.rac3r4life.online/
       icon: si:homeassistant
     it-tools:
       name: IT-Tools
