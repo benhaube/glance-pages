@@ -56,6 +56,7 @@
     matter-server:
       name: Matter Server
       description: The Open Home Foundation Matter Server
+      url: https://home.rac3r4life.online/config/matter/dashboard
       icon: auto-invert sh:matter-dark
       id: matter-server
     network-utils-ws:
