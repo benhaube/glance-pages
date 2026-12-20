@@ -23,10 +23,18 @@
       description: Install/Update ZimaOS Modules
       url: http://storage-server.internal/modules/modmanager/index.html
       icon: auto-invert /assets/lucide/layout-grid-plus.svg
+    - title: Movies
+      description: TV & Movies Manager
+      url: http://storage-server.internal/modules/zimaos-movies/
+      icon: auto-invert /assets/lucide/film.svg
     - title: PeerDrop
       description: Share Files Between Devices
       url: http://storage-server.internal/modules/icewhale_peerdrop/
       icon: auto-invert sh:snapdrop-dark
+    - title: Photos 
+      description: Photo Manager & Gallery
+      url: http://storage-server.internal/modules/icewhale_photos/
+      icon: auto-invert /assets/lucide/image.svg
     - title: Sync & Backup
       description: ZimaOS Backup Utility
       url: http://storage-server.internal/modules/zbackup/index.html
