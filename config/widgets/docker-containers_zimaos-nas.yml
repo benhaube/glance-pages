@@ -22,8 +22,10 @@
       id: authentik
     authentik-worker-1:
       parent: authentik
+      icon: si:authentik
     authentik-postgresql-1:
       parent: authentik
+      icon: si:postgresql
     beszel-agent:
       name: Beszel Agent
       description: Agent for Beszel Hub
@@ -36,6 +38,7 @@
       id: clamav
     clamav-dashboard-clamav-server-1:
       parent: clamav
+      icon: auto-invert sh:clamav-dark
     cloudflare-tunnel:
       name: Cloudflare Tunnel
       description: Reverse-Proxy Server
@@ -70,6 +73,7 @@
       id: gitea
     gitea_runner:
       parent: gitea
+      icon: si:ubuntu
     glances:
       name: Glances
       description: An Eye on Your System
@@ -93,10 +97,13 @@
       id: immich
     immich_machine_learning:
       parent: immich
+      icon: si:immich
     immich_postgres:
       parent: immich
+      icon: si:postgresql
     immich_redis:
       parent: immich
+      icon: si:immich
     netalertx:
       name: NetAlertX
       description: Centralized Network Visibility

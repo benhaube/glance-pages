@@ -19,7 +19,7 @@
     docker-proxy:
       name: Docker Proxy
       description: Read-Only Network Access
-      icon: auto-invert /assets/icons/docker-proxy.svg
+      icon: si:docker
     dockge-dockge-1:
       name: Dockge
       description: Docker Compose Manager
@@ -32,3 +32,4 @@
       id: healthchecks
     healthchecks-db-1:
       parent: healthchecks
+      icon: si:postgresql
