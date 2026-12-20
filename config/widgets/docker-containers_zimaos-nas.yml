@@ -4,6 +4,11 @@
   title-icon: auto-invert /assets/lucide/container.svg
   hide-by-default: false
   containers:
+    apprise:
+      name: Apprise API
+      description: REST API for Notifications
+      icon: auto-invert sh:apprise-dark
+      url: http://storage-server.internal:8100
     arcane:
       name: Arcane
       description: Modern Docker Management
@@ -47,7 +52,7 @@
     docker-proxy:
       name: Docker Proxy
       description: Read-Only Network Access
-      icon: auto-invert /assets/icons/docker-proxy.svg
+      icon: si:docker
     dockge:
       name: Dockge
       description: Docker Compose Manager
