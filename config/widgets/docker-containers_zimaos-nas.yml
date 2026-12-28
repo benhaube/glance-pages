@@ -13,7 +13,7 @@
       name: Arcane
       description: Modern Docker Management
       icon: auto-invert /assets/icons/arcane.svg
-      url: http://storage-server.internal:3552
+      url: https://storage-server.internal:3552
     authentik-server-1:
       name: Authentik Server
       description: SSO Provider
@@ -69,7 +69,7 @@
       name: Gitea
       description: Git With a Cup of Tea
       icon: auto-invert sh:git-dark
-      url: http://storage-server.internal:3080
+      url: https://storage-server.internal:3080
       id: gitea
     gitea_runner:
       parent: gitea
