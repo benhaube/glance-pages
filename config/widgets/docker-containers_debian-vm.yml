@@ -4,7 +4,7 @@
   title-icon: auto-invert /assets/lucide/container.svg
   hide-by-default: false
   containers:
-    arcane-edge-agent:
+    arcane-agent:
       name: Arcane Agent
       description: Modern Docker Management
       icon: auto-invert /assets/icons/arcane.svg
