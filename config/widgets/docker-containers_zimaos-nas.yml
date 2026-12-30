@@ -118,7 +118,7 @@
       name: OpenSpeedTest
       description: Test Network Performance
       icon: auto-invert sh:openspeedtest-dark
-      url: http://storage-server.internal:3004
+      url: https://storage-server.internal:3001
     portracker:
       name: Portracker
       description: Port Monitoring & Discovery
