@@ -1,6 +1,7 @@
 - type: custom-api
   title: UPS
   title-icon: auto-invert /assets/lucide/battery-charging.svg
+  allow-insecure: true
   cache: 5m
   url: https://storage-server.internal:8280/api/v1/devices/ups
   template: |
