@@ -4,8 +4,6 @@
   allow-insecure: true
   cache: 5m
   url: https://storage-server.internal:8280/api/v1/devices/ups
-  headers:
-    Authorization: "Basic ${secret:peanut_basic_auth}"
   basic-auth:
     username: admin
     password: ${secret:peanut_pw}
