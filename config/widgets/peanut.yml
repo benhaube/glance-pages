@@ -1,11 +1,10 @@
 - type: custom-api
-  title: UPS
+  title: Server UPS
   title-icon: auto-invert /assets/lucide/battery-charging.svg
   cache: 5m
   url: http://storage-server.internal:8280/api/v1/devices/ups
-  basic-auth:
-    username: admin
-    password: ${secret:peanut_pw}
+  headers:
+    Authorization: "Basic ${secret:peanut_basic_auth}"
   template: |
     {{ if .JSON.Exists "ups\\.status" }}
       {{ $jsonStatus := .JSON.String "ups\\.status" }}
